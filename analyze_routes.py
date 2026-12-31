@@ -21,7 +21,8 @@ The optimization is a minimise-cost-under-constraints problem, solved in two nes
        - 2-opt: reorder the stops inside each route to remove crossing legs.
 Because routing is solved for every candidate combination, the site choice reflects real route costs
 rather than a straight-line proxy. Both steps are heuristic / exhaustive-search methods, not a proof of
-the global optimum, but they are standard, fast and typically within a few percent of optimal.
+the global optimum. They are standard and fast, but Clarke-Wright saves kilometres, not vehicles: when the
+load is close to a whole number of full vehicles, a longer search may find a plan with one vehicle fewer.
 
 Distances are great-circle (haversine) kilometres multiplied by a circuity factor (default 1.3) to
 approximate road distance; travel time = distance / average speed + service time at each stop.

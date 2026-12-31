@@ -22,7 +22,8 @@ straight-line proxy — and it captures the genuine trade-off between a cheap bu
 
 > Distances are great-circle (haversine) kilometres × a circuity factor (default 1.3) to approximate road
 > distance; travel time = distance ÷ average speed + service time at each stop. Savings and 2-opt are fast, well-known
-> heuristics — typically within a few percent of the best possible routes, but not a proof of the global optimum.
+> heuristics, not a proof of the global optimum. Clarke-Wright saves kilometres rather than vehicles, so when the
+> load is close to a whole number of full vehicles a longer search may find a plan with one vehicle fewer.
 > For real road networks, replace the distance matrix with one from a routing API or OSRM.
 
 ## How it works
